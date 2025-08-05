@@ -1,0 +1,49 @@
+version: "3.8"
+
+services:
+  # MongoDB
+  mongodb:
+    image: mongo:7.0
+    container_name: auction_mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: password
+      MONGO_INITDB_DATABASE: auction_db
+    volumes:
+      - mongodb_data:/data/db
+      - ./mongo-init.js:/docker-entrypoint-initdb.d/mongo-init.js:ro
+    networks:
+      - auction_network
+
+  # Aplicação de Leilão
+  auction-app:
+    build: .
+    container_name: auction_app
+    restart: unless-stopped
+    ports:
+      - "8085:8085"
+    environment:
+      - MONGODB_URI=mongodb://admin:password@mongodb:27017
+      - MONGODB_DATABASE=auction_db
+      - AUCTION_DURATION=5m
+      - AUCTION_CHECK_INTERVAL=5m
+      - BATCH_INSERT_INTERVAL=3m
+      - MAX_BATCH_SIZE=5
+      - SERVER_PORT=8085
+    depends_on:
+      - mongodb
+    networks:
+      - auction_network
+    volumes:
+      - ./.env:/root/.env:ro
+
+volumes:
+  mongodb_data:
+    driver: local
+
+networks:
+  auction_network:
+    driver: bridge

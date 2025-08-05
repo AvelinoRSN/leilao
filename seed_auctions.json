@@ -1,0 +1,62 @@
+[
+  {
+    "product_name": "iPhone 15 Pro Max",
+    "category": "Eletronicos",
+    "description": "iPhone 15 Pro Max 256GB em excelente estado, com todos os acessorios originais incluidos. Aparelho com apenas 3 meses de uso, sem arranhoes ou defeitos.",
+    "condition": 0
+  },
+  {
+    "product_name": "MacBook Air M2",
+    "category": "Computadores",
+    "description": "MacBook Air com chip M2, 8GB RAM, 256GB SSD. Produto completamente novo, lacrado, com garantia de fabrica.",
+    "condition": 0
+  },
+  {
+    "product_name": "PlayStation 5",
+    "category": "Games",
+    "description": "PlayStation 5 usado por 6 meses, em otimo estado. Inclui 2 controles DualSense e 3 jogos: God of War Ragnarok, Spider-Man 2 e Horizon Forbidden West.",
+    "condition": 1
+  },
+  {
+    "product_name": "Samsung Galaxy S23",
+    "category": "Smartphones",
+    "description": "Samsung Galaxy S23 recondicionado pela Samsung, com 128GB de armazenamento. Produto testado e com garantia de 6 meses.",
+    "condition": 2
+  },
+  {
+    "product_name": "Nike Air Jordan 1",
+    "category": "Calcados",
+    "description": "Nike Air Jordan 1 Retro High OG 'Chicago' em excelente estado. Tamanho 42, usado apenas algumas vezes, sem marcas de desgaste.",
+    "condition": 1
+  },
+  {
+    "product_name": "iPad Pro 12.9",
+    "category": "Tablets",
+    "description": "iPad Pro 12.9 polegadas 5a geracao, 256GB, Wi-Fi + Cellular. Produto novo, ainda na caixa original com todos os acessorios.",
+    "condition": 0
+  },
+  {
+    "product_name": "Canon EOS R5",
+    "category": "Cameras",
+    "description": "Camera Canon EOS R5 mirrorless, corpo apenas. Usada profissionalmente por 1 ano, em perfeito estado de conservacao.",
+    "condition": 1
+  },
+  {
+    "product_name": "Apple Watch Series 9",
+    "category": "Smartwatches",
+    "description": "Apple Watch Series 9 GPS, 45mm, caixa de aluminio. Recondicionado pela Apple com garantia de 1 ano.",
+    "condition": 2
+  },
+  {
+    "product_name": "Sony WH-1000XM5",
+    "category": "Audio",
+    "description": "Fones de ouvido Sony WH-1000XM5, cancelamento de ruido ativo. Produto novo, lacrado, com garantia internacional.",
+    "condition": 0
+  },
+  {
+    "product_name": "Dell XPS 13",
+    "category": "Computadores",
+    "description": "Notebook Dell XPS 13, Intel i7, 16GB RAM, 512GB SSD. Usado por 2 anos, em bom estado, com alguns sinais de uso.",
+    "condition": 1
+  }
+]
